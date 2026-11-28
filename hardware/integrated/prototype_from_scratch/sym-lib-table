@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Thesis_Custom") (type "KiCad")
+    (uri "${KIPRJMOD}/Thesis_Custom.kicad_sym") (options "")
+    (descr "Corrected schematic symbols for this project"))
+)

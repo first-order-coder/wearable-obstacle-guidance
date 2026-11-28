@@ -1,0 +1,114 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-08T15:21:46",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d1f12d19-ecd3-4a99-8bb4-e2fc99eba8e4",
+            "violations": [
+                {
+                    "description": "Symbol 'TPS63060' doesn't match copy in library 'Regulator_Switching'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [TPS63060]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 151.13
+                            },
+                            "uuid": "9feb688d-622c-4a58-aa6a-13b0ccfbef52"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TPS63060' doesn't match copy in library 'Regulator_Switching'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [TPS63060]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 213.36
+                            },
+                            "uuid": "96da589d-2ea5-4545-8d24-c620258aeaa6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR019 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 139.7
+                            },
+                            "uuid": "a4e27238-c48c-474c-bab5-c2e85f9fd73a"
+                        },
+                        {
+                            "description": "Label '+5V'",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 274.32
+                            },
+                            "uuid": "1537bfd2-df0f-4250-8be0-1132a503cedc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR027 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 341.63,
+                                "y": 353.06
+                            },
+                            "uuid": "040696b7-a803-48ff-abf6-2ed445b7b953"
+                        },
+                        {
+                            "description": "Label 'GND'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 132.08
+                            },
+                            "uuid": "42de0519-4be0-4d2d-b40d-7f50fd18399a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                }
+            ]
+        }
+    ],
+    "source": "prototype_from_scratch.kicad_sch"
+}

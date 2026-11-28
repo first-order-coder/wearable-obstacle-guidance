@@ -1,0 +1,22 @@
+** Readable rendering of native KiCad 10.0.8 ERC.json **
+** Source: prototype_from_scratch.kicad_sch **
+** Date: 2026-11-08T15:21:46 **
+
+** Found zero errors and 4 warnings **
+[lib_symbol_mismatch]: Symbol 'TPS63060' doesn't match copy in library 'Regulator_Switching'
+    Severity: warning
+    @(63.5 mm, 151.13 mm): Symbol U6 [TPS63060]
+
+[lib_symbol_mismatch]: Symbol 'TPS63060' doesn't match copy in library 'Regulator_Switching'
+    Severity: warning
+    @(64.77 mm, 213.36 mm): Symbol U5 [TPS63060]
+
+[same_local_global_label]: Local and global labels have same name
+    Severity: warning
+    @(77.47 mm, 139.7 mm): Symbol #PWR019 Pin 1 [Power input, Line]
+    @(114.3 mm, 274.32 mm): Label '+5V'
+
+[same_local_global_label]: Local and global labels have same name
+    Severity: warning
+    @(341.63 mm, 353.06 mm): Symbol #PWR027 Pin 1 [Power input, Line]
+    @(501.65 mm, 132.08 mm): Label 'GND'
