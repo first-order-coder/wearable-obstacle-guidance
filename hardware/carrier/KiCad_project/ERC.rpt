@@ -1,0 +1,69 @@
+ERC report (2026-10-31T13:44:27, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(81.28 mm, 161.29 mm): Symbol #PWR01 Pin 1 [Power input, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(97.79 mm, 35.56 mm): Label 'VBAT_SW'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 111.76 mm): Label 'GPIO15'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 114.30 mm): Label 'GPIO2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 116.84 mm): Label 'GPIO0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 119.38 mm): Label 'GPIO4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 127.00 mm): Label 'GPIO5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 139.70 mm): Label 'GPIO3_RX0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 142.24 mm): Label 'GPIO1_TX0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(109.22 mm, 147.32 mm): Label 'GPIO23'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 114.30 mm): Label 'GPIO13'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 119.38 mm): Label 'GPIO12'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 121.92 mm): Label 'GPIO14'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 137.16 mm): Label 'GPIO35'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 139.70 mm): Label 'GPIO34'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 142.24 mm): Label 'GPIO39_VN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 144.78 mm): Label 'GPIO36_VP'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 147.32 mm): Label 'ESP_EN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(171.45 mm, 149.86 mm): Label 'ESP32_3V3'
+
+ ** ERC messages: 19  Errors 1  Warnings 18
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
