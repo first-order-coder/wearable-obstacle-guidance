@@ -46,7 +46,4 @@ The carrier prototype has been powered and bench-tested. Sensor measurements, di
 
 ![Assembled carrier PCB showing the ESP32, time-of-flight sensors and feedback modules](docs/images/carrier_pcb.jfif)
 
-Ginura Amarasena  
-BSc programme in Smart Electronic Systems, Riga Technical University
-
 **Thesis title:** Design and Experimental Evaluation of a Wearable Obstacle-Detection and Guidance System for Visually Impaired Users
