@@ -1,0 +1,45 @@
+
+Testing: black_surface
+Starting in 3 seconds...
+
+material,sample,reference_mm,measured_mm,error_mm,valid_zones,z27_mm,z28_mm,z35_mm,z36_mm
+black_surface,1,1000.0,NA,NA,0,1891,1875,1918,1859
+black_surface,2,1000.0,NA,NA,0,1891,1851,1918,1859
+black_surface,3,1000.0,NA,NA,0,1891,1851,1918,1859
+black_surface,4,1000.0,NA,NA,0,1891,1851,1918,1859
+black_surface,5,1000.0,NA,NA,0,1891,1887,1918,1859
+black_surface,6,1000.0,NA,NA,0,1891,1887,1918,1859
+black_surface,7,1000.0,NA,NA,0,1891,1916,1918,1859
+black_surface,8,1000.0,NA,NA,0,1891,1916,1918,1859
+black_surface,9,1000.0,NA,NA,0,1891,1916,1918,1859
+black_surface,10,1000.0,NA,NA,0,1891,1916,1918,1859
+black_surface,11,1000.0,NA,NA,0,1891,1916,1918,1859
+black_surface,12,1000.0,NA,NA,0,1875,1952,1918,1859
+black_surface,13,1000.0,NA,NA,0,1875,1952,1918,1859
+black_surface,14,1000.0,NA,NA,0,1875,1838,1918,1859
+black_surface,15,1000.0,NA,NA,0,1875,1838,1918,1859
+black_surface,16,1000.0,NA,NA,0,1875,1848,1918,1859
+black_surface,17,1000.0,NA,NA,0,1875,1848,1918,1859
+black_surface,18,1000.0,NA,NA,0,1875,1871,1918,1884
+black_surface,19,1000.0,NA,NA,0,1875,1871,1918,1884
+black_surface,20,1000.0,NA,NA,0,1875,1871,1918,1884
+black_surface,21,1000.0,NA,NA,0,1846,1871,1918,1884
+black_surface,22,1000.0,NA,NA,0,1846,1871,1918,1884
+black_surface,23,1000.0,NA,NA,0,1846,1871,1918,1884
+black_surface,24,1000.0,NA,NA,0,1874,1871,1918,1884
+black_surface,25,1000.0,NA,NA,0,1874,1871,1918,1884
+black_surface,26,1000.0,NA,NA,0,1874,1871,1918,1884
+black_surface,27,1000.0,NA,NA,0,1874,1871,1918,1884
+black_surface,28,1000.0,NA,NA,0,1841,1851,1918,1884
+black_surface,29,1000.0,NA,NA,1,1872,1851,1918,1884
+black_surface,30,1000.0,NA,NA,0,1872,1851,1918,1884
+
+----- SUMMARY -----
+Material: black_surface
+Valid measurements: 0/30
+Valid reading percentage (%): 0.00
+Missed detection percentage (%): 100.00
+-------------------
+
+Place next material at 1000 mm.
+Type material name and press ENTER.
