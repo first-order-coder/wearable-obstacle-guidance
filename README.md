@@ -45,5 +45,6 @@ In the spatial-response test, the target was approximately 1 m from the sensor. 
 The carrier prototype has been powered and bench-tested. Sensor measurements, directional vibration and audio output have been tested during development. The custom integrated PCB design is complete. The evaluation reported here covers bench experiments, and the thesis is in progress.
 
 ![Assembled carrier PCB showing the ESP32, time-of-flight sensors and feedback modules](docs/images/carrier_pcb.jfif)
+![Assembled carrier PCB and Final Wearable Prototype](docs/images/IMG_3205.HEIC)
 
 **Thesis title:** Design and Experimental Evaluation of a Wearable Obstacle-Detection and Guidance System for Visually Impaired Users
