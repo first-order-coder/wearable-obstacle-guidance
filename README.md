@@ -46,5 +46,6 @@ The carrier prototype has been powered and bench-tested. Sensor measurements, di
 
 ![Assembled carrier PCB showing the ESP32, time-of-flight sensors and feedback modules](docs/images/carrier_pcb.jfif)
 ![Assembled carrier PCB and Final Wearable Prototype](docs/images/wearable_final.jpg)
+![Assembled carrier PCB and Final Wearable Prototype](docs/images/03_Harness_3218.jpg)
 
 **Thesis title:** Design and Experimental Evaluation of a Wearable Obstacle-Detection and Guidance System for Visually Impaired Users
